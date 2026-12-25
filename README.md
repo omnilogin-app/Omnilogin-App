@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://www.omnilogin.net">
-  <img src="https://www.omnilogin.net/logo.png" alt="Omnilogin antidetect browser" width="140" />
+  <img src="./omnilogin-logo.png" alt="Omnilogin antidetect browser" width="140" />
 </a>
 
 # Omnilogin
